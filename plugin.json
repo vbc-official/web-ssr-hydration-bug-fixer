@@ -1,0 +1,17 @@
+{
+  "name": "web-ssr-hydration-bug-fixer",
+  "displayName": "Diagnosing and Fixing SSR Hydration Mismatches (Chẩn đoán và Sửa lỗi SSR Hydration Mismatch)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-ssr-hydration-bug-fixer",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Diagnosing and Fixing SSR Hydration Mismatches | Chẩn đoán và Sửa lỗi SSR Hydration Mismatch - Khoanh vùng và xử lý triệt để lỗi SSR hydration mismatch trong React",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-ssr-hydration-bug-fixer (Chẩn đoán và Sửa lỗi SSR Hydration Mismatch) to my current task",
+    "Validate inputs and checklist for web-ssr-hydration-bug-fixer"
+  ]
+}
